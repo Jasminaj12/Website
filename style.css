@@ -1,0 +1,311 @@
+/* --- Global Styles & Aesthetic Fonts --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Quicksand', sans-serif;
+    color: #4a433f; 
+    background-color: #f7f5f0;
+    line-height: 1.6;
+}
+
+/* --- HERO & NAVBAR (Light Pastel Sage Green) --- */
+.hero-section {
+    background-color: #e3ecd5; 
+    padding: 20px 40px 80px 40px;
+    text-align: center;
+    border-bottom: 6px dashed #d2dfbe;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto 60px auto;
+}
+
+.logo {
+    font-family: 'Comfortaa', cursive;
+    font-weight: 700;
+    font-size: 1.6rem;
+    color: #4d5f38;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #5d6e4a;
+    font-weight: 700;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #cc7a8a; 
+    transform: translateY(-2px);
+}
+
+.hero-content h1 {
+    font-family: 'Comfortaa', cursive;
+    font-size: 2.8rem;
+    color: #3e4e2b;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 1.1rem;
+    color: #687a55;
+    font-style: italic;
+}
+
+/* --- CATEGORIES (Neutral Warm Linen Cream) --- */
+.categories-section {
+    background-color: #fcfbfa;
+    padding: 30px 20px;
+}
+
+.section-center {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.category-pill {
+    background-color: #ffffff;
+    border: 2px solid #e9e5db;
+    padding: 10px 22px;
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    color: #6e6560;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+    transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275), background-color 0.3s;
+}
+
+.category-pill:hover {
+    transform: translateY(-5px) scale(1.05);
+    background-color: #fff3f5; 
+    border-color: #ffcad4;
+}
+
+/* --- MAIN SECTIONS BACKGROUND (Soft Pastel Blue) --- */
+.recipes-section {
+    background-color: #edf4f5; 
+    padding: 80px 20px;
+}
+
+.section-title-container {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-title-container h2 {
+    font-family: 'Comfortaa', cursive;
+    font-size: 2.2rem;
+    color: #4b5d68;
+    margin-bottom: 10px;
+}
+
+.section-title-container p {
+    font-size: 1rem;
+    color: #7b8e99;
+}
+
+.recipe-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 35px;
+    max-width: 1100px;
+    margin: 0 auto; 
+}
+
+/* --- INTERACTIVE CARDS --- */
+.recipe-card {
+    background-color: #ffffff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(135,150,160,0.15);
+    border: 2px solid transparent;
+    cursor: pointer;
+    text-align: left;
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.4s ease, border-color 0.4s ease;
+}
+
+.recipe-card:hover {
+    transform: translateY(-12px) scale(1.01) rotate(0.5deg);
+    box-shadow: 0 25px 40px rgba(110,125,135,0.25);
+    border-color: #b8cfd4; 
+}
+
+.img-frame {
+    width: 100%;
+    height: 280px; 
+    overflow: hidden;
+    background-color: #f7f5f0;
+}
+
+.img-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.recipe-card:hover .img-frame img {
+    transform: scale(1.06);
+}
+
+.card-text {
+    padding: 25px;
+}
+
+.card-text h3 {
+    font-family: 'Comfortaa', cursive;
+    font-size: 1.3rem;
+    color: #3b4952;
+    margin-bottom: 10px;
+    transition: color 0.3s ease;
+}
+
+.recipe-card:hover .card-text h3 {
+    color: #62828a; 
+}
+
+.desc {
+    font-size: 0.9rem;
+    color: #707a80;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.mini-recipe {
+    background-color: #f7f9fa;
+    padding: 14px;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    color: #5c666c;
+    line-height: 1.5;
+    border-left: 4px solid #b8cfd4;
+}
+
+/* --- SHOP STYLING (Little Rounded Light Green Button) --- */
+.shop-action {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.price {
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: #4a5c50;
+}
+
+.buy-btn {
+    background-color: #cedebd; 
+    color: #43543d;
+    font-family: 'Quicksand', sans-serif;
+    font-weight: 700;
+    font-size: 0.85rem;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px; 
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(160, 180, 140, 0.2);
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.buy-btn:hover {
+    background-color: #b9cca4; 
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(140, 160, 120, 0.35);
+}
+
+/* --- ABOUT PAGE STYLING (Centered Layout Engine) --- */
+.about-container {
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center; 
+    padding: 40px 20px;
+}
+
+.about-container p {
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+    color: #5a524e;
+}
+
+/* --- SUBSCRIBE PAGE INPUTS & BUTTON GLOW-UP --- */
+
+/* White circle oval text boxes */
+.sub-input {
+    background-color: #ffffff !important;
+    border: 2px solid #e2ecee !important;
+    padding: 16px 28px !important;
+    border-radius: 50px !important; /* Forces the perfect circle oval look */
+    font-size: 1rem !important;
+    color: #4a433f !important;
+    outline: none !important;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.01) !important;
+    width: 100% !important;
+}
+
+/* Light green circle oval button */
+.submit-form-btn {
+    background-color: #cedebd !important; /* Soft light green matching your shop */
+    color: #43543d !important;
+    font-weight: 700 !important;
+    font-size: 1rem !important;
+    padding: 16px 28px !important;
+    border: none !important;
+    border-radius: 50px !important; /* Forces the perfect circle oval look */
+    cursor: pointer !important;
+    box-shadow: 0 4px 12px rgba(160, 180, 140, 0.2) !important;
+    transition: all 0.3s ease !important;
+    width: 100% !important;
+}
+
+/* Button hover effect */
+.submit-form-btn:hover {
+    background-color: #b9cca4 !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 6px 18px rgba(140, 160, 120, 0.35) !important;
+}
+
+/* --- FOOTER (Centered with Dotted Top Border) --- */
+footer {
+    background-color: #e3ecd5;
+    text-align: center; /* Centers the text inside the footer */
+    display: flex;
+    justify-content: center; /* Double-ensures centering across all browsers */
+    align-items: center;
+    padding: 40px 20px;
+    color: #5d6e4a;
+    font-weight: 700;
+    font-size: 0.9rem;
+    border-top: 6px dashed #d2dfbe;; /* Add a sweet dotted line using your soft blue tint */
+}
+
+/* --- CENTER THE SUBSCRIBE CARD LAYOUT --- */
+.recipes-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 60vh; /* Gives it perfect vertical breathing room to center beautifully */
+}
